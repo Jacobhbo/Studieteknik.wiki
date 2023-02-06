@@ -1,3 +1,0 @@
-### Se målpind
-
-Markdown: ### Tutorial
