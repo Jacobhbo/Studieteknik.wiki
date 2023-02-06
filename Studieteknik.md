@@ -1,3 +1,1 @@
-### Se målpind
-
-Markdown: ### Tutorial
+# Studieteknik
