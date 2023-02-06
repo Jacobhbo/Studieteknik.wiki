@@ -1,1 +1,0 @@
-https://github.com/Jacobhbo/Studieteknik/wiki/_new
