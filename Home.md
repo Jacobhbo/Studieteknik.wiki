@@ -1,3 +1,19 @@
 # Studieteknik
 
 ### [Se målpind](https://github.com/Jacobhbo/Studieteknik/wiki/M%C3%A5lpind)
+
+### Markdown: [Tutorial](https://www.markdowntutorial.com/lesson/1/)
+
+### • [Italics and Bold](https://www.markdowntutorial.com/lesson/1/)
+ 
+### • [Headers](https://www.markdowntutorial.com/lesson/2/)
+
+### • [Links](https://www.markdowntutorial.com/lesson/3/)
+
+### • [Images](https://www.markdowntutorial.com/lesson/4/)
+
+### • [Blockquotes](https://www.markdowntutorial.com/lesson/5/)
+
+### • [Lists](https://www.markdowntutorial.com/lesson/6/)
+
+### • [Paragraphs](https://www.markdowntutorial.com/lesson/7/)
