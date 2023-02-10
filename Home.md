@@ -43,22 +43,15 @@ Step 4 – Plan Like a General
 Separate planning from doing.
 
 This will let you focus on doing without thinking making you more efficient.
-
 Create and update a long-term plan for your education from day 1.
-
 Plan your week on a Sunday and match your tasks to your energy levels:
-
 Make a list of academic and non-academic things you must do this week.
-Group those activities by “High” and “Low” thought-intensity work.
-Plan and adapt your tasks during the week to your energy levels.
-Get to know when your typical high energy level times are and adjust accordingly.
-Plan your day the night before or first thing in the morning:
+
 
 Look at your calendar and to do lists.
 
 Step 5 – Build a Better Study Environment
 Design your environment deliberately to minimise friction.
-
 Optimise location and music.
 Minimise real-world and technical distractions.
 For location:
@@ -69,9 +62,9 @@ Think out of the box (e.g., attend concentrated seminars or work weekends on a t
 Step 6 – Fight Entropy and Stay Organised
 Organise your files the right way:
 
-Download and install [Dropbox](https://db.tt/thVcz3Pu)/[Google Drive](https://www.google.com/drive/) – gives you access to your files wherever you are.
+Download and install Dropbox, gives you access to your files wherever you are.
 Set up your folder structure – split your life into sensible pieces as a start.
-Set up your college folder – split it e.g., by year > class > projects, add extra folders for e.g., clubs.
+
 
 Step 7 – Defeat Procrastination
 Only say, “I don’t feel like it” if you add “but I’m going to do it anyway.”
