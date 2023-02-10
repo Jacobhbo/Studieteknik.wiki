@@ -73,7 +73,7 @@ Develop a focus and questions to answer – This will break down and give your r
 Keep your research focussed and systematic
 
 
-## Step 10 – Make Group Projects Suck Less
+Step 10 – Make Group Projects Suck Less
 Make good use of the first meeting:
 Get everyone knowing everyone
 Make small-talk and be a generally nice human being.
