@@ -22,5 +22,5 @@
 
 ## Cases
 
-#### • [Søg Elever](![d](C:\Users\jacob\OneDrive\Billeder))
+#### • [Søg Elever](https://www.github.com/Jacobhbo/Studieteknik/wiki/Søg/Elever)
 #### • [Søg Lærere]()
