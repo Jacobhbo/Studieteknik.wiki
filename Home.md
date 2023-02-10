@@ -9,9 +9,7 @@
 #### • [Links](https://www.markdowntutorial.com/lesson/3/)
 #### • [Images](https://www.markdowntutorial.com/lesson/4/)
 #### • [Blockquotes](https://www.markdowntutorial.com/lesson/5/)
-
 #### • [Lists](https://www.markdowntutorial.com/lesson/6/)
-
 #### • [Paragraphs](https://www.markdowntutorial.com/lesson/7/)
 
 ## 10 Steps To Earning Better Grades
