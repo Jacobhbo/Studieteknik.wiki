@@ -95,12 +95,19 @@ Gather names, numbers, emails – send these to the whole group during the meeti
 
 Mål: Giv lærere og elever mulighed for at få et overblik over, hvilke elever og lærere der er tilknyttet hvert kursus.
 
-Initiering:
+
+Initiering
+
 Primær: Lærer
+
 Sekundær: Student
+
 
 Beskrivelse: Baseret på søgeparametre vil skuespilleren få et overblik over, hvilket kursus faget er en del af.
 
+
 Slutresultat
+
 Success: If a match is found the correlated data is successfully retrieved
+
 Fejl: A valid match does not return data, or data is returned with no valid match
