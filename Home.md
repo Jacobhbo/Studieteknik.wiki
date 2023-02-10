@@ -90,3 +90,17 @@ Gather names, numbers, emails – send these to the whole group during the meeti
 #### • [Søg Elever](https://github.com/Jacobhbo/Studieteknik/wiki/S%C3%B8g-Elever)
 #### • [Søg Lærere](https://github.com/Jacobhbo/Studieteknik/wiki/S%C3%B8g-L%C3%A6rer)
 #### • [Søg Fag](https://github.com/Jacobhbo/Studieteknik/wiki/S%C3%B8g-Fag)
+
+## User case beskrivelse
+
+Mål: Giv lærere og elever mulighed for at få et overblik over, hvilke elever og lærere der er tilknyttet hvert kursus.
+
+Initiering:
+Primær: Lærer
+Sekundær: Student
+
+Beskrivelse: Baseret på søgeparametre vil skuespilleren få et overblik over, hvilket kursus faget er en del af.
+
+Slutresultat
+Success: If a match is found the correlated data is successfully retrieved
+Fejl: A valid match does not return data, or data is returned with no valid match
