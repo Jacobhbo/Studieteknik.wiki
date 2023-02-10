@@ -18,4 +18,4 @@
 
 ### • [Paragraphs](https://www.markdowntutorial.com/lesson/7/)
 
-10 Steps To Earning Better Grades
+### 10 Steps To Earning Better Grades
