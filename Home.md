@@ -22,6 +22,6 @@
 
 ## Cases
 
-#### • [Søg Elever]()
+#### • [Søg Elever](https://github.com/Jacobhbo/Studieteknik/wiki/S%C3%B8g-Elever)
 #### • [Søg Lærere](https://github.com/Jacobhbo/Studieteknik/wiki/S%C3%B8g-L%C3%A6rer)
 #### • [Søg Fag]()
