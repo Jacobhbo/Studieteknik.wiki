@@ -8,7 +8,7 @@
 #### • [Headers](https://github.com/Jacobhbo/Studieteknik/wiki/_new)
 #### • [Links](https://github.com/Jacobhbo/Studieteknik/wiki/Links)
 #### • [Images](https://github.com/Jacobhbo/Studieteknik/wiki/Images)
-#### • [Blockquotes]()
+#### • [Blockquotes](https://github.com/Jacobhbo/Studieteknik/wiki/Blockqoutes)
 #### • [Lists]()
 #### • [Paragraphs]()
 
