@@ -1,1 +1,0 @@
-10 Steps to earning beter grades
