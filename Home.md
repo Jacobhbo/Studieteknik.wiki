@@ -7,7 +7,7 @@
 #### • [Italics and Bold](https://github.com/Jacobhbo/Studieteknik/wiki/Italics-and-bold)
 #### • [Headers](https://github.com/Jacobhbo/Studieteknik/wiki/_new)
 #### • [Links](https://github.com/Jacobhbo/Studieteknik/wiki/Links)
-#### • [Images]()
+#### • [Images](https://github.com/Jacobhbo/Studieteknik/wiki/Images)
 #### • [Blockquotes]()
 #### • [Lists]()
 #### • [Paragraphs]()
