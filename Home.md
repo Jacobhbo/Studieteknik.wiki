@@ -10,7 +10,7 @@
 #### • [Images](https://github.com/Jacobhbo/Studieteknik/wiki/Images)
 #### • [Blockquotes](https://github.com/Jacobhbo/Studieteknik/wiki/Blockqoutes)
 #### • [Lists](https://github.com/Jacobhbo/Studieteknik/wiki/Lists)
-#### • [Paragraphs]()
+#### • [Paragraphs](https://github.com/Jacobhbo/Studieteknik/wiki/Paragrahps)
 
 ## 10 Steps To Earning Better Grades
 
