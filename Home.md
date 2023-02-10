@@ -21,3 +21,7 @@
 ## 10 Steps To Earning Better Grades
 
 ## Software Development Model
+
+Waterfall model: En lineær tilgang, hvor hvert trin i softwareudviklingsprocessen skal være afsluttet, før næste trin kan begynde.
+
+Agile model: En iterativ og inkrementel tilgang, hvor softwareudviklingen er delt op i små iterative cykler, der leverer en fungerende software løbende.
