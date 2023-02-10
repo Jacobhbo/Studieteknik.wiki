@@ -22,4 +22,7 @@
 
 ## Cases
 
-#### • [Italics and Bold](http://www.umlet.com/umletino/umletino.html)
+#### • [Søg Elever](
+![elev](https://user-images.githubusercontent.com/111510486/218077740-de2c1123-45ce-451a-9da2-1f0ec1370f76.PNG)
+)
+#### • [Søg Lærere]()
