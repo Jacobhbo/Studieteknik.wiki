@@ -26,51 +26,36 @@ Take lots of notes.
 
 Step 2 – Take More Effective Notes
 Copying down word for word will distract you from taking time to understand the content.
-
 Instead, focus more on what is meant (meaning) than what is said (syntax) when taking notes
 
 tep 3 – Get More Out of Your Textbooks
 Don’t do all your assigned reading.
-
 Much will be covered in class; and
 You won’t be tested on a lot of it.
 Instead, gauge your classes and split your reading into:
-
 Primary readings – things you must read (like the generally required textbook); and
 Secondary readings – things it would be nice to read (smaller books, articles, case studies etc…).
 
 Step 4 – Plan Like a General
 Separate planning from doing.
-
 This will let you focus on doing without thinking making you more efficient.
 Create and update a long-term plan for your education from day 1.
-Plan your week on a Sunday and match your tasks to your energy levels:
-Make a list of academic and non-academic things you must do this week.
-
-
 Look at your calendar and to do lists.
 
 Step 5 – Build a Better Study Environment
 Design your environment deliberately to minimise friction.
 Optimise location and music.
-Minimise real-world and technical distractions.
-For location:
-
 Work where others are working (e.g., libraries, coffee shops and cowering spaces).
-Think out of the box (e.g., attend concentrated seminars or work weekends on a topic).
 
 Step 6 – Fight Entropy and Stay Organised
 Organise your files the right way:
-
 Download and install Dropbox, gives you access to your files wherever you are.
 Set up your folder structure – split your life into sensible pieces as a start.
 
 
 Step 7 – Defeat Procrastination
 Only say, “I don’t feel like it” if you add “but I’m going to do it anyway.”
-
 The Procrastination Equation is a useful way to think about motivation. It says:
-
 Motivation = (Expectancy x Value) / (Impulsiveness x Delay) where
 Expectancy – your perceived odds of succeeding at the task;
 Value – how much you care about the reward;
@@ -78,7 +63,6 @@ Value – how much you care about the reward;
 
 Step 8 – Study Smarter
 Get used to assessments by replicating test conditions when you study. To do so:
-
 Gather your materials – syllabus, handouts, notes, assignments, textbook.
 Identify the topics likely to come up in tests – prioritise these in your learning.
 
@@ -91,7 +75,6 @@ Keep your research focussed and systematic
 
 ## Step 10 – Make Group Projects Suck Less
 Make good use of the first meeting:
-
 Get everyone knowing everyone
 Make small-talk and be a generally nice human being.
 Gather names, numbers, emails – send these to the whole group during the meeting.
