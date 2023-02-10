@@ -17,3 +17,5 @@
 ### • [Lists](https://www.markdowntutorial.com/lesson/6/)
 
 ### • [Paragraphs](https://www.markdowntutorial.com/lesson/7/)
+
+10 Steps To Earning Better Grades
