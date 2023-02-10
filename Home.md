@@ -81,38 +81,27 @@ The Procrastination Equation is a useful way to think about motivation. It says:
 Motivation = (Expectancy x Value) / (Impulsiveness x Delay) where
 Expectancy – your perceived odds of succeeding at the task;
 Value – how much you care about the reward;
-Impulsiveness – how easily distracted you are; and
-Delay – the time it’ll take you to get the reward.
+.
 
 Step 8 – Study Smarter
 Get used to assessments by replicating test conditions when you study. To do so:
 
 Gather your materials – syllabus, handouts, notes, assignments, textbook.
 Identify the topics likely to come up in tests – prioritise these in your learning.
-Create study guides for each topic – design questions that will test your active recall on the topic.
-Get studying – write model answers to the questions.
-Test yourself – practice until it’s easy to answer those questions under test conditions.
+
 
 Step 9 – Write Better Papers
 Do an unstructured brain dump – Knowledge, questions, points, sources, quotes.
 Develop a focus and questions to answer – This will break down and give your research direction.
 Keep your research focussed and systematic
-Find sources – Use [Wikipedia](https://www.wikipedia.org/), textbooks and [Google Scholar](https://scholar.google.com/) to find sources.
-Make a personal copy – Save or scan a copy to e.g., [Evernote](https://evernote.com/) or [Dropbox](https://db.tt/thVcz3Pu).
-Annotate the material – Skim while creating short notes that reference page numbers.
-Decide if you’re done – Stop when you have at least 2 facts to support each main point.
 
-tep 10 – Make Group Projects Suck Less
+
+## Step 10 – Make Group Projects Suck Less
 Make good use of the first meeting:
 
 Get everyone knowing everyone
 Make small-talk and be a generally nice human being.
 Gather names, numbers, emails – send these to the whole group during the meeting.
-Have everyone share a bit about themselves (strengths, weaknesses, likes, dislikes).
-Set up goals and expectations – “When in doubt, be the leader.”
-Create and schedule milestones for the project.
-Assign every task to someone specific based on strengths and preferences (never assume something will get done).
-Set a time for the next meeting.
 
 ## Software Development Model
 
