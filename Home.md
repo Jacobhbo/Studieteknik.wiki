@@ -21,3 +21,5 @@
 • Agile model: En iterativ og inkrementel tilgang, hvor softwareudviklingen er delt op i små iterative cykler, der leverer en fungerende software løbende.
 
 ## Cases
+
+#### • [Italics and Bold](http://www.umlet.com/umletino/umletino.html)
