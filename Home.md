@@ -15,10 +15,12 @@
 ## 10 Steps To Earning Better Grades
 
 Step 1 – Pay Better Attention in Class
+
 Avoid burn out by staying healthy:
 
 Eat healthy 90% of the time.
-Work out regularly.Get at least 6 hours of sleep
+Work out regularly.
+Get at least 6 hours of sleep
 
 Sit up front.
 Speak up in class discussions.
@@ -29,11 +31,16 @@ Copying down word for word will distract you from taking time to understand the 
 Instead, focus more on what is meant (meaning) than what is said (syntax) when taking notes
 
 tep 3 – Get More Out of Your Textbooks
+
 Don’t do all your assigned reading.
+
 Much will be covered in class; and
 You won’t be tested on a lot of it.
+
 Instead, gauge your classes and split your reading into:
+
 Primary readings – things you must read (like the generally required textbook); and
+
 Secondary readings – things it would be nice to read (smaller books, articles, case studies etc…).
 
 Step 4 – Plan Like a General
